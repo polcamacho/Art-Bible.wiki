@@ -4,3 +4,5 @@
 3. [Content](Content)
 4. [Applications to our games](Applications-to-our-games)
 5. [Examples](Examples)
+6. [Task](Task)
+7. [References](References)
