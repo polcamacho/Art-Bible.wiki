@@ -1,0 +1,1 @@
+After all this, discuss and start thinking of how would be focused your art and design your own art bible.
