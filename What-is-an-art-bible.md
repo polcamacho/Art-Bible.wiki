@@ -1,5 +1,4 @@
-An art bible is a document that defines the art style of the videogame. In other words, it describes every aspect of the game in terms of what will look like, and avoids mixing different types of art in order to be coherent and maintaint its quality. <br/>
+An art bible is a document that defines the art style of the videogame. In other words, it describes every aspect of the game in terms of what will look like, and avoids mixing different types of art in order to be coherent and maintain its quality. This document helps art department understand which direction the art takes.<br/>
 
-It is created before the art production by the art director.
-
+It is created before the art production by the art director, after the design document,  that establishes the function, the mechanics and the entire experience of the game. So, things like color scheme, the user interface or assets creation are specified there.
 <img src="https://image.slidesharecdn.com/pencillatikshirajngdc2013talk-131117032017-phpapp01/95/game-art-bible-secret-sauce-to-making-great-game-art-27-638.jpg?cb=1468096463">
